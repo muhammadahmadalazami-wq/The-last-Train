@@ -1,0 +1,48 @@
+START | Medical Room | Room: F4-R2 | Energy: 100 | Time: 50 | Score: 0
+COLLECT | Emergency Access Card | Room: F4-R2 | Energy: 99 | Time: 49 | Score: 0
+COLLECT | Medical Kit | Room: F4-R2 | Energy: 98 | Time: 48 | Score: 0
+MOVE | Window | Room: F4-R1 | Energy: 95 | Time: 46 | Score: 0
+USE | Medical Kit | Room: F4-R1 | Energy: 94 | Time: 45 | Score: 100
+MOVE | Stairs | Room: F5-R1 | Energy: 92 | Time: 44 | Score: 100
+INSPECT | Security Room | Room: F5-R1 | Energy: 91 | Time: 43 | Score: 110
+MOVE | Door | Room: F5-R2 | Energy: 89 | Time: 42 | Score: 110
+MOVE | Door | Room: F5-R3 | Energy: 87 | Time: 41 | Score: 110
+COLLECT | Cat Carrier | Room: F5-R3 | Energy: 86 | Time: 40 | Score: 110
+MOVE | Window | Room: F5-R4 | Energy: 83 | Time: 38 | Score: 110
+COLLECT | Observation Token | Room: F5-R4 | Energy: 82 | Time: 52 | Score: 110
+MOVE | Lift 2 | Room: F4-R4 | Energy: 78 | Time: 49 | Score: 110
+MOVE | Door | Room: F4-R3 | Energy: 76 | Time: 48 | Score: 110
+INSPECT | Maintenance Corridor | Room: F4-R3 | Energy: 75 | Time: 47 | Score: 120
+MOVE | Door | Room: F4-R4 | Energy: 73 | Time: 46 | Score: 120
+MOVE | Lift 2 | Room: F2-R4 | Energy: 69 | Time: 43 | Score: 120
+MOVE | Door | Room: F2-R3 | Energy: 67 | Time: 42 | Score: 120
+MOVE | Lift 1 | Room: F1-R2 | Energy: 63 | Time: 39 | Score: 120
+COLLECT | Master Key | Room: F1-R2 | Energy: 62 | Time: 38 | Score: 130
+MOVE | Window | Room: F1-R1 | Energy: 59 | Time: 36 | Score: 130
+MOVE | Stairs | Room: F2-R1 | Energy: 57 | Time: 35 | Score: 130
+MOVE | Stairs | Room: F3-R1 | Energy: 55 | Time: 34 | Score: 130
+MOVE | Locked Door | Room: F3-R2 | Energy: 53 | Time: 33 | Score: 130
+COLLECT | Fuse | Room: F3-R2 | Energy: 52 | Time: 32 | Score: 130
+INSPECT | Security Vestibule | Room: F3-R2 | Energy: 51 | Time: 31 | Score: 140
+MOVE | Window | Room: F3-R3 | Energy: 48 | Time: 29 | Score: 140
+MOVE | Door | Room: F3-R4 | Energy: 46 | Time: 28 | Score: 140
+COLLECT | Lift Pass | Room: F3-R4 | Energy: 45 | Time: 27 | Score: 160
+USE | Fuse | Room: F3-R4 | Energy: 44 | Time: 26 | Score: 180
+MOVE | Door | Room: F3-R3 | Energy: 42 | Time: 25 | Score: 180
+USE | Cat Carrier | Room: F3-R3 | Energy: 41 | Time: 24 | Score: 280
+MOVE | Window | Room: F3-R2 | Energy: 38 | Time: 22 | Score: 280
+MOVE | Locked Door | Room: F3-R1 | Energy: 36 | Time: 21 | Score: 280
+MOVE | Stairs | Room: F2-R1 | Energy: 34 | Time: 20 | Score: 280
+MOVE | Stairs | Room: F1-R1 | Energy: 32 | Time: 19 | Score: 280
+MOVE | Window | Room: F1-R2 | Energy: 29 | Time: 17 | Score: 280
+MOVE | Lift 1 | Room: F2-R3 | Energy: 25 | Time: 14 | Score: 280
+MOVE | Door | Room: F2-R4 | Energy: 23 | Time: 13 | Score: 280
+MOVE | Lift 2 | Room: F5-R4 | Energy: 19 | Time: 10 | Score: 280
+MOVE | Window | Room: F5-R3 | Energy: 16 | Time: 8 | Score: 280
+MOVE | Door | Room: F5-R2 | Energy: 14 | Time: 7 | Score: 280
+MOVE | Door | Room: F5-R1 | Energy: 12 | Time: 6 | Score: 280
+UNLOCK | Cabinet | Room: F5-R1 | Energy: 11 | Time: 5 | Score: 310
+COLLECT | Cabinet / Train Key | Room: F5-R1 | Energy: 10 | Time: 4 | Score: 320
+MOVE | Door | Room: F5-R2 | Energy: 8 | Time: 3 | Score: 320
+USE | Cabinet / Train Key | Room: F5-R2 | Energy: 7 | Time: 2 | Score: 520
+VICTORY | Mission complete | Room: F5-R2 | Energy: 7 | Time: 2 | Score: 520

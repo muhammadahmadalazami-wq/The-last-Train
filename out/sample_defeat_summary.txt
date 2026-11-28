@@ -1,0 +1,51 @@
+==================================================
+ THE LAST TRAIN - FINAL SESSION REPORT
+==================================================
+RESULT: DEFEAT - Time ran out
+FINAL SCORE: 0 / 520
+REMAINING ENERGY: 25 / 100
+REMAINING TIME: 0 / 100
+
+OBJECTIVE CHECKLIST
+[ ] Master Key Collected (+10)
+[ ] Clue Digit 4 Found (+10)
+[ ] Clue Digit 2 Found (+10)
+[ ] Clue Digit 7 Found (+10)
+[ ] Cabinet Unlocked (Code 427) (+30)
+[ ] Train Key Acquired (+10)
+[ ] Passenger Rescued (F4-R1) (+100)
+[ ] Cat Secured (F3-R3) (+100)
+[ ] Fuse Installed at Panel (F3-R4) (+20)
+[ ] Lift Pass Collected (F3-R4) (+20)
+[ ] Train Prepared & Boarded (F5-R2) (+100)
+[ ] Full Mission Victory Bonus (+100)
+
+SESSION AUDIT (every successful action with resources after it)
+1. START | Entrance Lobby | Room: F1-R1 | Energy: 100 | Time: 50 | Score: 0
+2. MOVE | Window | Room: F1-R2 | Energy: 97 | Time: 48 | Score: 0
+3. MOVE | Window | Room: F1-R1 | Energy: 94 | Time: 46 | Score: 0
+4. MOVE | Window | Room: F1-R2 | Energy: 91 | Time: 44 | Score: 0
+5. MOVE | Window | Room: F1-R1 | Energy: 88 | Time: 42 | Score: 0
+6. MOVE | Window | Room: F1-R2 | Energy: 85 | Time: 40 | Score: 0
+7. MOVE | Window | Room: F1-R1 | Energy: 82 | Time: 38 | Score: 0
+8. MOVE | Window | Room: F1-R2 | Energy: 79 | Time: 36 | Score: 0
+9. MOVE | Window | Room: F1-R1 | Energy: 76 | Time: 34 | Score: 0
+10. MOVE | Window | Room: F1-R2 | Energy: 73 | Time: 32 | Score: 0
+11. MOVE | Window | Room: F1-R1 | Energy: 70 | Time: 30 | Score: 0
+12. MOVE | Window | Room: F1-R2 | Energy: 67 | Time: 28 | Score: 0
+13. MOVE | Window | Room: F1-R1 | Energy: 64 | Time: 26 | Score: 0
+14. MOVE | Window | Room: F1-R2 | Energy: 61 | Time: 24 | Score: 0
+15. MOVE | Window | Room: F1-R1 | Energy: 58 | Time: 22 | Score: 0
+16. MOVE | Window | Room: F1-R2 | Energy: 55 | Time: 20 | Score: 0
+17. MOVE | Window | Room: F1-R1 | Energy: 52 | Time: 18 | Score: 0
+18. MOVE | Window | Room: F1-R2 | Energy: 49 | Time: 16 | Score: 0
+19. MOVE | Window | Room: F1-R1 | Energy: 46 | Time: 14 | Score: 0
+20. MOVE | Window | Room: F1-R2 | Energy: 43 | Time: 12 | Score: 0
+21. MOVE | Window | Room: F1-R1 | Energy: 40 | Time: 10 | Score: 0
+22. MOVE | Window | Room: F1-R2 | Energy: 37 | Time: 8 | Score: 0
+23. MOVE | Window | Room: F1-R1 | Energy: 34 | Time: 6 | Score: 0
+24. MOVE | Window | Room: F1-R2 | Energy: 31 | Time: 4 | Score: 0
+25. MOVE | Window | Room: F1-R1 | Energy: 28 | Time: 2 | Score: 0
+26. MOVE | Window | Room: F1-R2 | Energy: 25 | Time: 0 | Score: 0
+27. DEFEAT | Mission failed | Room: F1-R2 | Energy: 25 | Time: 0 | Score: 0
+TOTAL LOGGED ENTRIES: 27

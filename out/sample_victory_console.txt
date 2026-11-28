@@ -1,0 +1,604 @@
+==================================================
+ THE LAST TRAIN - SIMULATION INITIALIZED
+==================================================
+Rescue the injured passenger and the cat, find the Train Key,
+and board the last train before your Energy or Time runs out.
+1. Start a new game
+2. Load saved game
+0. Exit
+Choice: GAME: THE LAST TRAIN                                                    
+        +-----------+-----------+-----------+-----------+          L2
+     |  | F5-R1     D F5-R2     D F5-R3     W F5-R4     |          |
+     |  |  7  ^     |           |     @     |   &       |          |
+S3---|  +-----------+-----------+-----------+-----------+          |
+     |  | F4-R1     W F4-R2     # F4-R3     D F4-R4     |          L2
+        | !         |   %    $  |     2     |           |          .
+        +-----------+-----------+-----------+-----------+          .
+     |  | F3-R1     L F3-R2     W F3-R3     D F3-R4     |          .
+     |  |           |   4     * |      ~    |  ;    (   |          .
+S2---|  +-----------+-----------+-----------+-----------+          .
+     |  | F2-R1     D F2-R2    L1 F2-R3     D F2-R4     |==========L2
+     |  |           |           |    \      |           |          
+S1---|  +-----------+-----------+-----------+-----------+          
+     |  | F1-R1     W F1-R2    L1 F1-R3     D F1-R4     |          
+     |  |           |    <      |           |   )   )   |         
+     |  +-----------+-----------+-----------+-----------+        
+D=Door  W=Window  L=Locked door  #=Wall  L1/L2=Lifts  S1/S2/S3=Stairs
+(The drawing shows where items started. Use Inspect to see what is left in a room.)
+Choose your starting room. Enter floor (1-5) and room (1-4), example 4 2: Reachability check: 20 of 20 rooms can be reached from F4-R2.
+You start in F4-R2 (Medical Room).
+
+--------------------------------------------------
+ LOCATION : F4-R2 (Medical Room)
+ ENERGY   : 100/100   TIME: 50/100   SCORE: 0/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 0
+ INVENTORY: (empty)
+--------------------------------------------------
+ EXITS: F4-R1 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You picked up the Emergency Access Card.
+The card gives you 3 emergency trips on Lift 2.
+
+--------------------------------------------------
+ LOCATION : F4-R2 (Medical Room)
+ ENERGY   : 99/100   TIME: 49/100   SCORE: 0/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card
+--------------------------------------------------
+ EXITS: F4-R1 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You picked up the Medical Kit.
+
+--------------------------------------------------
+ LOCATION : F4-R2 (Medical Room)
+ ENERGY   : 98/100   TIME: 48/100   SCORE: 0/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card, [%] Medical Kit
+--------------------------------------------------
+ EXITS: F4-R1 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F4-R1 (First Aid Station).
+
+--------------------------------------------------
+ LOCATION : F4-R1 (First Aid Station)
+ ENERGY   : 95/100   TIME: 46/100   SCORE: 0/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card, [%] Medical Kit
+--------------------------------------------------
+ EXITS: F4-R2 (Window), F5-R1 (Stairs)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to use (example: %): You treated the passenger. They can walk to the train now! (+100 points)
+
+--------------------------------------------------
+ LOCATION : F4-R1 (First Aid Station)
+ ENERGY   : 94/100   TIME: 45/100   SCORE: 100/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card
+--------------------------------------------------
+ EXITS: F4-R2 (Window), F5-R1 (Stairs)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Stairs to F5-R1 (Security Room).
+
+--------------------------------------------------
+ LOCATION : F5-R1 (Security Room)
+ ENERGY   : 92/100   TIME: 44/100   SCORE: 100/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card
+--------------------------------------------------
+ EXITS: F4-R1 (Stairs), F5-R2 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+You look around F5-R1 (Security Room):
+  [7] Clue Digit 7
+  [^] Cabinet / Train Key
+You found a clue! The digit 7 is written here. (+10 points)
+
+--------------------------------------------------
+ LOCATION : F5-R1 (Security Room)
+ ENERGY   : 91/100   TIME: 43/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card
+--------------------------------------------------
+ EXITS: F4-R1 (Stairs), F5-R2 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F5-R2 (Train Boarding Platform).
+
+--------------------------------------------------
+ LOCATION : F5-R2 (Train Boarding Platform)
+ ENERGY   : 89/100   TIME: 42/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card
+--------------------------------------------------
+ EXITS: F5-R1 (Door), F5-R3 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F5-R3 (Storage Room).
+
+--------------------------------------------------
+ LOCATION : F5-R3 (Storage Room)
+ ENERGY   : 87/100   TIME: 41/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card
+--------------------------------------------------
+ EXITS: F5-R2 (Door), F5-R4 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You picked up the Cat Carrier.
+
+--------------------------------------------------
+ LOCATION : F5-R3 (Storage Room)
+ ENERGY   : 86/100   TIME: 40/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F5-R2 (Door), F5-R4 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F5-R4 (Observation Deck).
+
+--------------------------------------------------
+ LOCATION : F5-R4 (Observation Deck)
+ ENERGY   : 83/100   TIME: 38/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F2-R4 (Lift 2), F4-R4 (Lift 2), F5-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You used the Observation Token. +15 Time.
+
+--------------------------------------------------
+ LOCATION : F5-R4 (Observation Deck)
+ ENERGY   : 82/100   TIME: 52/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 3
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F2-R4 (Lift 2), F4-R4 (Lift 2), F5-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): Emergency trip used. Emergency trips left: 2
+You went through the Lift 2 to F4-R4 (Office).
+
+--------------------------------------------------
+ LOCATION : F4-R4 (Office)
+ ENERGY   : 78/100   TIME: 49/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 2
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F2-R4 (Lift 2), F4-R3 (Door), F5-R4 (Lift 2)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F4-R3 (Maintenance Corridor).
+
+--------------------------------------------------
+ LOCATION : F4-R3 (Maintenance Corridor)
+ ENERGY   : 76/100   TIME: 48/100   SCORE: 110/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 2
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F4-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+You look around F4-R3 (Maintenance Corridor):
+  [2] Clue Digit 2
+You found a clue! The digit 2 is written here. (+10 points)
+
+--------------------------------------------------
+ LOCATION : F4-R3 (Maintenance Corridor)
+ ENERGY   : 75/100   TIME: 47/100   SCORE: 120/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 2
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F4-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F4-R4 (Office).
+
+--------------------------------------------------
+ LOCATION : F4-R4 (Office)
+ ENERGY   : 73/100   TIME: 46/100   SCORE: 120/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 2
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F2-R4 (Lift 2), F4-R3 (Door), F5-R4 (Lift 2)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): Emergency trip used. Emergency trips left: 1
+You went through the Lift 2 to F2-R4 (Meeting Room).
+
+--------------------------------------------------
+ LOCATION : F2-R4 (Meeting Room)
+ ENERGY   : 69/100   TIME: 43/100   SCORE: 120/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F2-R3 (Door), F4-R4 (Lift 2), F5-R4 (Lift 2)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F2-R3 (Lab).
+
+--------------------------------------------------
+ LOCATION : F2-R3 (Lab)
+ ENERGY   : 67/100   TIME: 42/100   SCORE: 120/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F1-R2 (Lift 1), F1-R3 (Lift 1), F2-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Lift 1 to F1-R2 (Reception).
+
+--------------------------------------------------
+ LOCATION : F1-R2 (Reception)
+ ENERGY   : 63/100   TIME: 39/100   SCORE: 120/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier
+--------------------------------------------------
+ EXITS: F1-R1 (Window), F2-R2 (Lift 1), F2-R3 (Lift 1)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You picked up the Master Key.
+
+--------------------------------------------------
+ LOCATION : F1-R2 (Reception)
+ ENERGY   : 62/100   TIME: 38/100   SCORE: 130/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key
+--------------------------------------------------
+ EXITS: F1-R1 (Window), F2-R2 (Lift 1), F2-R3 (Lift 1)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F1-R1 (Entrance Lobby).
+
+--------------------------------------------------
+ LOCATION : F1-R1 (Entrance Lobby)
+ ENERGY   : 59/100   TIME: 36/100   SCORE: 130/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key
+--------------------------------------------------
+ EXITS: F1-R2 (Window), F2-R1 (Stairs)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Stairs to F2-R1 (Lounge).
+
+--------------------------------------------------
+ LOCATION : F2-R1 (Lounge)
+ ENERGY   : 57/100   TIME: 35/100   SCORE: 130/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key
+--------------------------------------------------
+ EXITS: F1-R1 (Stairs), F2-R2 (Door), F3-R1 (Stairs)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Stairs to F3-R1 (Stairwell Annex).
+
+--------------------------------------------------
+ LOCATION : F3-R1 (Stairwell Annex)
+ ENERGY   : 55/100   TIME: 34/100   SCORE: 130/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key
+--------------------------------------------------
+ EXITS: F2-R1 (Stairs), F3-R2 (Locked Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Locked Door to F3-R2 (Security Vestibule).
+
+--------------------------------------------------
+ LOCATION : F3-R2 (Security Vestibule)
+ ENERGY   : 53/100   TIME: 33/100   SCORE: 130/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key
+--------------------------------------------------
+ EXITS: F3-R1 (Locked Door), F3-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You picked up the Fuse.
+
+--------------------------------------------------
+ LOCATION : F3-R2 (Security Vestibule)
+ ENERGY   : 52/100   TIME: 32/100   SCORE: 130/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [*] Fuse
+--------------------------------------------------
+ EXITS: F3-R1 (Locked Door), F3-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+You look around F3-R2 (Security Vestibule):
+  [4] Clue Digit 4
+You found a clue! The digit 4 is written here. (+10 points)
+
+--------------------------------------------------
+ LOCATION : F3-R2 (Security Vestibule)
+ ENERGY   : 51/100   TIME: 31/100   SCORE: 140/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [*] Fuse
+--------------------------------------------------
+ EXITS: F3-R1 (Locked Door), F3-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F3-R3 (Animal Room).
+
+--------------------------------------------------
+ LOCATION : F3-R3 (Animal Room)
+ ENERGY   : 48/100   TIME: 29/100   SCORE: 140/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [*] Fuse
+--------------------------------------------------
+ EXITS: F3-R2 (Window), F3-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F3-R4 (Control Room).
+
+--------------------------------------------------
+ LOCATION : F3-R4 (Control Room)
+ ENERGY   : 46/100   TIME: 28/100   SCORE: 140/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [*] Fuse
+--------------------------------------------------
+ EXITS: F3-R3 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You picked up the Lift Pass.
+
+--------------------------------------------------
+ LOCATION : F3-R4 (Control Room)
+ ENERGY   : 45/100   TIME: 27/100   SCORE: 160/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [*] Fuse, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F3-R3 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to use (example: %): Fuse installed in the Control Panel! (+20 points)
+With your Lift Pass, Lift 2 now works normally.
+
+--------------------------------------------------
+ LOCATION : F3-R4 (Control Room)
+ ENERGY   : 44/100   TIME: 26/100   SCORE: 180/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F3-R3 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F3-R3 (Animal Room).
+
+--------------------------------------------------
+ LOCATION : F3-R3 (Animal Room)
+ ENERGY   : 42/100   TIME: 25/100   SCORE: 180/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F3-R2 (Window), F3-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to use (example: %): The cat is safe inside the Cat Carrier! (+100 points)
+
+--------------------------------------------------
+ LOCATION : F3-R3 (Animal Room)
+ ENERGY   : 41/100   TIME: 24/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F3-R2 (Window), F3-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F3-R2 (Security Vestibule).
+
+--------------------------------------------------
+ LOCATION : F3-R2 (Security Vestibule)
+ ENERGY   : 38/100   TIME: 22/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F3-R1 (Locked Door), F3-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Locked Door to F3-R1 (Stairwell Annex).
+
+--------------------------------------------------
+ LOCATION : F3-R1 (Stairwell Annex)
+ ENERGY   : 36/100   TIME: 21/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F2-R1 (Stairs), F3-R2 (Locked Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Stairs to F2-R1 (Lounge).
+
+--------------------------------------------------
+ LOCATION : F2-R1 (Lounge)
+ ENERGY   : 34/100   TIME: 20/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F1-R1 (Stairs), F2-R2 (Door), F3-R1 (Stairs)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Stairs to F1-R1 (Entrance Lobby).
+
+--------------------------------------------------
+ LOCATION : F1-R1 (Entrance Lobby)
+ ENERGY   : 32/100   TIME: 19/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F1-R2 (Window), F2-R1 (Stairs)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F1-R2 (Reception).
+
+--------------------------------------------------
+ LOCATION : F1-R2 (Reception)
+ ENERGY   : 29/100   TIME: 17/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F1-R1 (Window), F2-R2 (Lift 1), F2-R3 (Lift 1)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Lift 1 to F2-R3 (Lab).
+
+--------------------------------------------------
+ LOCATION : F2-R3 (Lab)
+ ENERGY   : 25/100   TIME: 14/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F1-R2 (Lift 1), F1-R3 (Lift 1), F2-R4 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F2-R4 (Meeting Room).
+
+--------------------------------------------------
+ LOCATION : F2-R4 (Meeting Room)
+ ENERGY   : 23/100   TIME: 13/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F2-R3 (Door), F4-R4 (Lift 2), F5-R4 (Lift 2)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Lift 2 to F5-R4 (Observation Deck).
+
+--------------------------------------------------
+ LOCATION : F5-R4 (Observation Deck)
+ ENERGY   : 19/100   TIME: 10/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F2-R4 (Lift 2), F4-R4 (Lift 2), F5-R3 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Window to F5-R3 (Storage Room).
+
+--------------------------------------------------
+ LOCATION : F5-R3 (Storage Room)
+ ENERGY   : 16/100   TIME: 8/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F5-R2 (Door), F5-R4 (Window)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F5-R2 (Train Boarding Platform).
+
+--------------------------------------------------
+ LOCATION : F5-R2 (Train Boarding Platform)
+ ENERGY   : 14/100   TIME: 7/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F5-R1 (Door), F5-R3 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F5-R1 (Security Room).
+
+--------------------------------------------------
+ LOCATION : F5-R1 (Security Room)
+ ENERGY   : 12/100   TIME: 6/100   SCORE: 280/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F4-R1 (Stairs), F5-R2 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the cabinet code: Click! The cabinet is open. (+30 points) Collect the Train Key [^].
+
+--------------------------------------------------
+ LOCATION : F5-R1 (Security Room)
+ ENERGY   : 11/100   TIME: 5/100   SCORE: 310/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass
+--------------------------------------------------
+ EXITS: F4-R1 (Stairs), F5-R2 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to collect (example: <): You took the Train Key from the cabinet.
+
+--------------------------------------------------
+ LOCATION : F5-R1 (Security Room)
+ ENERGY   : 10/100   TIME: 4/100   SCORE: 320/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass, [^] Train Key
+--------------------------------------------------
+ EXITS: F4-R1 (Stairs), F5-R2 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter target floor and room (example: 2 1): You went through the Door to F5-R2 (Train Boarding Platform).
+
+--------------------------------------------------
+ LOCATION : F5-R2 (Train Boarding Platform)
+ ENERGY   : 8/100   TIME: 3/100   SCORE: 320/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass, [^] Train Key
+--------------------------------------------------
+ EXITS: F5-R1 (Door), F5-R3 (Door)
+1. Move   2. Inspect room   3. Collect item   4. Use item   5. Unlock cabinet
+6. Show map   7. Show objectives   8. Save game   9. Save and quit   0. Quit
+Choice: 
+Enter the item symbol to use (example: %): The train starts! Everyone is on board. (+100 train, +100 victory bonus)
+
+--------------------------------------------------
+ LOCATION : F5-R2 (Train Boarding Platform)
+ ENERGY   : 7/100   TIME: 2/100   SCORE: 520/520
+ LIFT 2 EMERGENCY TRIPS LEFT: 1
+ INVENTORY: [$] Emergency Access Card, [@] Cat Carrier, [<] Master Key, [(] Lift Pass, [^] Train Key
+--------------------------------------------------
+==================================================
+ MISSION COMPLETE - THE LAST TRAIN HAS LEFT!
+==================================================
+Final score: 520 / 520
+Summary written to ./out/game_summary.txt

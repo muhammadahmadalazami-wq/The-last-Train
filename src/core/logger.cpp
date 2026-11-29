@@ -7,7 +7,7 @@
 #include <cstdlib>
 using namespace std;
 
-void startSessionLog()// clear pervious info from the file 
+void startSessionLog()
 {
     ofstream file(LOG_FILE,ios::trunc);
     if(!file)
@@ -130,7 +130,7 @@ int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR])
   {
     if(!splitKeyValue(line,key,MAX_NAME_LEN,value,MAX_LINE_LEN))
     {
-       continue;   // title line
+       continue;
     }
     int f=0;
     int r=0;

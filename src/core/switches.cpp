@@ -3,7 +3,7 @@
 #include "util.h"
 bool canUseLift1(int fromFloor,int toFloor)
 {
-    if(fromFloor==toFloor
+    if(fromFloor==toFloor)
     {
         return false;
     }
